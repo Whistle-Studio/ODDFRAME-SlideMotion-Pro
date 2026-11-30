@@ -174,16 +174,16 @@
 
 **복잡한 과정은 줄이고, 콘텐츠의 완성도에 집중하세요.**
 
-<br>
-
 ### [ODDFRAME SlideMotion Pro 다운로드](https://github.com/Whistle-Studio/ODDFRAME-SlideMotion-Pro/releases/latest/download/ODDFRAME.SlideMotion_pro.zip)
 
 Windows 64-bit · Free Software
 
-</div>
+
 
 다운로드한 ZIP 파일의 압축을 해제한 후
 프로그램을 실행해 주세요.
+
+</div>
 
 ---
 
