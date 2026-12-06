@@ -1,3 +1,4 @@
+
 <h1 align="center">ODDFRAME SlideMotion Pro</h1>
 
 <p align="center">
@@ -9,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="./badges/version1.1.0.png" height="28" alt="Version 1.1.0">
+
   <img src="./badges/windows.png" height="28" alt="Windows 10 / 11">
   <img src="./badges/free.png" height="28" alt="Free">
 </p>
@@ -76,6 +77,8 @@
 **프레젠테이션 기반 영상 제작**
 
 - PPT 및 PPTX 불러오기
+- PPTX 드래그 앤 드롭 열기
+- 프로젝트 파일 드래그 앤 드롭 열기
 - 슬라이드 디자인 활용
 - 애니메이션 효과 편집
 - 화면 전환 효과 설정
@@ -111,6 +114,7 @@
 - 전체 영상 통합 오디오 및 BGM 트랙
 - 일반 오디오 및 BGM 트랙 구분
 - 드래그 앤 드롭 음원 배치
+- 오디오 및 BGM 교차 삽입 방지
 - 자동 오디오 트랙 생성
 - 트랙 및 개별 음원 볼륨 조절
 - 페이드 인·아웃 및 음소거
@@ -174,12 +178,29 @@
 | 출력 형식 | MP4 |
 | 배포 방식 | 자체 포함 (Self-contained) |
 | .NET 런타임 | 별도 설치 불필요 |
-| 배포 버전 | v1.1.0 |
+| 배포 버전 | v1.1.1 |
 | 이용료 | 무료 |
 
 <br>
 
 ## Release Notes · 업데이트 내역
+
+### Version 1.1.1 — Hotfix
+
+**Presentation & Project**
+
+- PPTX 파일 드래그 앤 드롭 열기 지원
+- SlideMotion 프로젝트 파일 드래그 앤 드롭 열기 지원
+
+**Audio & BGM**
+
+- 오디오 트랙에 BGM 음원이 삽입되는 문제 수정
+- BGM 트랙에 일반 오디오 음원이 삽입되는 문제 수정
+- 오디오 및 BGM 트랙 간 교차 드래그 앤 드롭 차단
+- 오디오 및 BGM 트랙 간 교차 복사·붙여넣기 차단
+- 빈 트랙에서도 동일한 음원 유형 제한 적용
+
+<br>
 
 ### Version 1.1.0
 
@@ -221,7 +242,7 @@
 
 **복잡한 과정은 줄이고, 콘텐츠의 완성도에 집중하세요.**
 
-### [ODDFRAME SlideMotion Pro v1.1.0 다운로드](https://github.com/Whistle-Studio/ODDFRAME-SlideMotion-Pro/releases/latest/download/ODDFRAME.SlideMotion_pro.zip)
+### [ODDFRAME SlideMotion Pro v1.1.1 다운로드](https://github.com/Whistle-Studio/ODDFRAME-SlideMotion-Pro/releases/latest/download/ODDFRAME.SlideMotion_pro.zip)
 
 Windows 64-bit · Free Software
 
