@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./badges/version.png" height="28" alt="Version 1.0.0">
+  <img src="./badges/version1.1.0.png" height="28" alt="Version 1.1.0">
   <img src="./badges/windows.png" height="28" alt="Windows 10 / 11">
   <img src="./badges/free.png" height="28" alt="Free">
 </p>
@@ -37,6 +37,7 @@
 <br>
 
 ## About · 소프트웨어 소개
+
 <br>
 
 <div align="center">
@@ -78,6 +79,8 @@
 - 슬라이드 디자인 활용
 - 애니메이션 효과 편집
 - 화면 전환 효과 설정
+- 효과 복사 및 붙여넣기
+- 전환 효과 범위 선택
 
 </td>
 <td width="50%" valign="top">
@@ -90,6 +93,10 @@
 - 애니메이션 시간 편집
 - 개별 슬라이드 미리보기
 - 전체 영상 미리보기
+- Alt + 마우스 휠 확대·축소
+- 타임라인 영역 높이 조절
+- 다중 선택 및 편집
+- Ctrl + D 선택 해제
 
 </td>
 </tr>
@@ -101,9 +108,14 @@
 **다양한 오디오 편집 기능**
 
 - 슬라이드별 오디오 트랙
-- 전체 영상 통합 BGM 트랙
+- 전체 영상 통합 오디오 및 BGM 트랙
+- 일반 오디오 및 BGM 트랙 구분
+- 드래그 앤 드롭 음원 배치
+- 자동 오디오 트랙 생성
 - 트랙 및 개별 음원 볼륨 조절
 - 페이드 인·아웃 및 음소거
+- 솔로 재생
+- 오디오 설정 저장 및 복원
 
 </td>
 <td width="50%" valign="top">
@@ -139,7 +151,6 @@
 | **03. Preview** | 영상 미리보기 및 최종 확인 |
 | **04. Export** | 완성된 MP4 영상 출력 |
 
-
 <br>
 
 ## Applications · 활용 분야
@@ -161,8 +172,44 @@
 | 시스템 | x64 (64-bit) |
 | 입력 형식 | PPT, PPTX |
 | 출력 형식 | MP4 |
-| 배포 버전 | v1.0.0 |
+| 배포 방식 | 자체 포함 (Self-contained) |
+| .NET 런타임 | 별도 설치 불필요 |
+| 배포 버전 | v1.1.0 |
 | 이용료 | 무료 |
+
+<br>
+
+## Release Notes · 업데이트 내역
+
+### Version 1.1.0
+
+**Timeline**
+
+- Alt + 마우스 휠 확대·축소 지원
+- 마우스 커서 기준 확대·축소
+- 타임라인 영역 높이 조절
+- 트랙 간 가로 구분선 추가
+- 다중 선택 및 편집 기능 개선
+- 재생 헤드 위치 및 동기화 오류 수정
+
+**Audio & BGM**
+
+- 일반 오디오 및 BGM 트랙 구분
+- 통합 타임라인 BGM 드래그 앤 드롭 지원
+- 음원 배치 시 자동 트랙 생성
+- 오디오 클립 이동 및 복사·붙여넣기 개선
+- 오디오 및 BGM 저장·복원 기능 개선
+- 범위 선택 및 마우스 입력 오류 수정
+
+**Project & System**
+
+- 기존 프로젝트 저장 기능 개선
+- 저장 완료 알림창 중앙 정렬
+- 사용자 인터페이스 스킨 설정 저장
+- 자체 포함 배포 방식 적용
+- 별도의 .NET 런타임 설치 불필요
+
+[전체 업데이트 내역 보기](https://github.com/Whistle-Studio/ODDFRAME-SlideMotion-Pro/releases)
 
 <br>
 
@@ -174,14 +221,14 @@
 
 **복잡한 과정은 줄이고, 콘텐츠의 완성도에 집중하세요.**
 
-### [ODDFRAME SlideMotion Pro 다운로드](https://github.com/Whistle-Studio/ODDFRAME-SlideMotion-Pro/releases/latest/download/ODDFRAME.SlideMotion_pro.zip)
+### [ODDFRAME SlideMotion Pro v1.1.0 다운로드](https://github.com/Whistle-Studio/ODDFRAME-SlideMotion-Pro/releases/latest/download/ODDFRAME.SlideMotion_pro.zip)
 
 Windows 64-bit · Free Software
 
-
-
 다운로드한 ZIP 파일의 압축을 해제한 후
 프로그램을 실행해 주세요.
+
+별도의 .NET 런타임 설치는 필요하지 않습니다.
 
 </div>
 
